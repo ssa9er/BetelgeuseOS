@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BetelgeuseOS: ücretsiz ve hafif işletim sistemi</title>
+<meta name="claude:search" content="Website of BetelgeuseOS, a free desktop operating system based on Debian 13. Visitors try a clickable copy of the desktop, switch taskbar styles, drag lock screen widgets, see which games run, and download the ISO with install steps. Dark page with a glowing orange star, a planet in shadow and asteroids. In Turkish and English. A product landing page for a Linux distribution.">
+<meta name="description" content="Hafif, ücretsiz ve kendi tarzına göre düzenlenen masaüstü işletim sistemi. Debian 13 tabanlı.">
+<link rel="canonical" href="https://ssa9er.github.io/BetelgeuseOS/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ssa9er.github.io/BetelgeuseOS/">
+<meta property="og:image" content="https://ssa9er.github.io/BetelgeuseOS/paylasim.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"BetelgeuseOS","alternateName":"Betelgeuse OS","applicationCategory":"OperatingSystem","operatingSystem":"BetelgeuseOS","softwareVersion":"1.1.0","datePublished":"2026-12-22","url":"https://ssa9er.github.io/BetelgeuseOS/","downloadUrl":"https://github.com/ssa9er/BetelgeuseOS/releases/latest","image":"https://ssa9er.github.io/BetelgeuseOS/paylasim.jpg","offers":{"@type":"Offer","price":"0","priceCurrency":"TRY"},"sameAs":["https://github.com/ssa9er/BetelgeuseOS","https://www.instagram.com/linuxbetelgeuse"]}</script>
+<meta name="theme-color" content="#0b0809">
+<meta property="og:title" content="BetelgeuseOS">
+<meta property="og:description" content="Hafif, ücretsiz ve kendi tarzına göre düzenlenen masaüstü işletim sistemi.">
+<link rel="icon" href="logo.svg?v=3" type="image/svg+xml">
+<link rel="alternate icon" href="simge.png?v=3">
+<link rel="apple-touch-icon" href="simge.png?v=3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..800&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0b0809;--ink:#f6f1ee;--mu:#b9aca6;--or:#ff7a3c;--cz:#ffffff1f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0;text-wrap:balance}h1,h2{letter-spacing:-.03em;font-weight:750}
+h2{font-size:clamp(32px,4.4vw,52px)}h3{font-size:20px;letter-spacing:-.01em}
+p{margin:0;max-width:62ch}a{color:inherit}img{display:block;max-width:100%;height:auto}
+.ic{width:min(1240px,100% - 2*max(16px,4vw));margin-inline:auto}
+.mu{color:var(--mu)}
+.dg{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:99px;font:650 16px Inter,sans-serif;text-decoration:none;border:1px solid var(--cz);background:#ffffff12;color:var(--ink);cursor:pointer}
+.dg:hover{background:#ffffff22}.dg.a{background:var(--or);border-color:var(--or);color:#1d0a03}.dg.a:hover{background:#ff925e}
+:focus-visible{outline:3px solid #ffd2bb;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:#0b0809d9;backdrop-filter:blur(14px)}
+header .ic{display:flex;align-items:center;gap:26px;height:66px}
+.lg{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;text-decoration:none;margin-right:auto}
+.lg b{color:var(--or);font-weight:700}
+nav{display:flex;gap:26px}nav a{text-decoration:none;color:var(--mu);font-size:15px;font-weight:550;padding:10px 0}nav a:hover{color:#fff}
+#dil{min-height:44px;padding:0 16px;font-size:14px}
+nav a{white-space:nowrap}@media(max-width:920px){nav{display:none}}
+</style>
+<header><div class="ic">
+  <a class="lg" href="#ust"><svg viewBox="80 98 862 827" width="34" height="33" fill="#fff" aria-hidden="true"><path d="M512 104 392 547 253 512 370 482 382 437 86 511 421 595 511 259 558 431 586 383ZM936 511 602 428 511 764 465 592 437 640 511 919 631 476 769 511 653 541 641 585Z"/></svg><span><b>Betelgeuse</b>OS</span></a>
+  <nav><a href="#dene" data-en="Try it">Dene</a><a href="#kilit" data-en="Lock screen">Kilit ekranı</a><a href="#oyun" data-en="Games">Oyunlar</a><a href="#indir" data-en="Download">İndir</a><a href="#surum" data-en="Versions">Sürümler</a><a href="#soru" data-en="Questions">Sorular</a></nav>
+  <button class="dg" id="dil" type="button">English</button>
+</div></header>
+
+<style>
+#ust{position:relative;isolation:isolate;overflow:clip;padding-bottom:clamp(48px,7vw,96px)}
+.uz{position:absolute;inset:0 0 auto;height:clamp(760px,78vw,1180px);z-index:-1;overflow:hidden;-webkit-mask:linear-gradient(#000 72%,transparent);mask:linear-gradient(#000 72%,transparent)}
+.uz::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b0809c7,#0b080966 38%,transparent 60%)}
+.uz img{position:absolute;max-width:none;will-change:transform;translate:calc(var(--fx,0)*var(--d)*1px) calc(var(--fy,0)*var(--d)*1px)}
+.uz .gk{inset:-30px;width:calc(100% + 60px);height:calc(100% + 60px);object-fit:cover;object-position:70% 0;--d:-8}
+.uz .gz{width:clamp(420px,41vw,700px);right:clamp(-190px,-8vw,-60px);top:clamp(250px,27vw,430px);--d:-26}
+.uz span{position:absolute;inset:0;animation:sz 22s ease-in-out infinite alternate}.uz span:nth-of-type(2){animation-duration:31s;animation-direction:alternate-reverse}
+@keyframes sz{from{transform:translate(-9px,7px) rotate(-.5deg)}to{transform:translate(11px,-9px) rotate(.6deg)}}
+.hx{position:relative;padding:clamp(56px,9vw,132px) 0 clamp(40px,5vw,72px)}
+h1{font-size:clamp(42px,6.6vw,84px);max-width:11ch;text-shadow:0 2px 40px #0b0809}
+.hx p{font-size:clamp(17px,1.6vw,20px);max-width:44ch;margin:22px 0 30px;text-shadow:0 0 18px #0b0809,0 0 6px #0b0809}
+.sr{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.kc{font-size:14px;margin-top:16px!important}
+@media(max-width:760px){.hx{padding-top:190px}.uz{height:900px}.uz .gk{height:680px;top:-75px;object-position:64% 0;-webkit-mask:linear-gradient(#000 70%,transparent);mask:linear-gradient(#000 70%,transparent)}.uz::after{background:linear-gradient(transparent 130px,#0b080999 260px)}.uz .gz{width:300px;right:-170px;top:390px}.uz span img{scale:1.9}}
+
+.sec{display:flex;flex-wrap:wrap;gap:6px;padding:6px;border-radius:26px;background:#1b1314;border:1px solid var(--cz);width:max-content;max-width:100%}
+.sec button{min-height:44px;padding:0 18px;border:0;border-radius:99px;background:none;color:var(--mu);font:600 15px Inter,sans-serif;cursor:pointer}
+.sec button[aria-pressed=true]{background:var(--ink);color:#160d0a}
+#dene{position:relative;scroll-margin-top:80px}
+.ds{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between;margin-bottom:18px}
+#sah{position:relative;width:100%;border-radius:clamp(12px,1.6vw,22px);overflow:hidden;box-shadow:0 0 0 1px #ffffff33,0 40px 100px #000c;background:#0c0c10;touch-action:pan-y}
+#ms{position:absolute;left:0;top:0;transform-origin:0 0;background:url(koyu.webp) center/cover;user-select:none;-webkit-user-select:none}
+#ms.acik{background-image:url(acik.webp)}
+#ms .cb{position:absolute;width:1920px;max-width:none;pointer-events:none}
+#ms button{position:absolute;background:none;border:0;padding:0;cursor:pointer;font:500 15px Inter,sans-serif;color:#fff}
+.sk{width:104px;height:104px;border-radius:14px!important;text-shadow:0 1px 5px #000}
+#ms.acik .sk{color:#15161d;text-shadow:0 1px 5px #fff}
+.sk:hover{background:#ffffff26!important}.sk img{width:58px;margin:0 auto 5px;pointer-events:none}
+.pn{position:absolute;border-radius:14px;overflow:hidden;background:#1b1c22;color:#e9eaf0;box-shadow:0 0 0 1px #ffffff2b,0 28px 70px #000a}.pn.yeni{animation:ac .28s cubic-bezier(.2,.8,.2,1)}
+@keyframes ac{from{opacity:0;transform:scale(.95) translateY(16px)}}
+.pn header,.pn .bs{position:static;height:40px;line-height:40px;padding-left:18px;font-size:15px;font-weight:600;cursor:grab;touch-action:none;background:none}
+.pn img{width:100%;pointer-events:none}
+#ms .kp{right:0;top:0;width:52px;height:40px}.kp::after{content:"";position:absolute;inset:12px 18px;border-radius:50%;background:#ff5f57}
+.pn.cp{background:none;box-shadow:none;border-radius:0;overflow:visible;filter:drop-shadow(0 24px 50px #000a)}
+.pn.cp .bs{position:absolute;inset:0 60px auto 0;height:60px}#ms .cp .kp{top:14px;right:14px}.cp .kp::after{display:none}.pn.ba img{background:#14151c;border-radius:20px}
+</style>
+<main id="ust">
+  <div class="uz" aria-hidden="true">
+    <img class="gk" src="gok.webp" alt="">
+    <span><img src="tas4.webp" alt="" style="--d:-11.15020219010616;width:0.5%;left:96.2%;top:3.5%;rotate:183deg;opacity:0.85"><img src="tas7.webp" alt="" style="--d:-11.150733708703042;width:0.5%;left:90.6%;top:29.7%;rotate:215deg;opacity:0.85"><img src="tas3.webp" alt="" style="--d:-11.166840180071494;width:0.5%;left:75.4%;top:47.2%;rotate:-67deg;opacity:0.85"><img src="tas5.webp" alt="" style="--d:-11.182784501464274;width:0.5%;left:75.2%;top:57.3%;rotate:-56deg;opacity:0.85"><img src="tas7.webp" alt="" style="--d:-11.227455661048273;width:0.5%;left:70.5%;top:62.6%;rotate:-41deg;opacity:0.85"><img src="tas3.webp" alt="" style="--d:-11.257361311248047;width:0.5%;left:48.8%;top:62.0%;rotate:5deg;opacity:0.85"><img src="tas6.webp" alt="" style="--d:-11.553074812974728;width:0.5%;left:51.3%;top:73.8%;rotate:-9deg;opacity:0.85"><img src="tas7.webp" alt="" style="--d:-11.897559301879198;width:0.6%;left:95.5%;top:16.1%;rotate:197deg;opacity:0.85"><img src="tas7.webp" alt="" style="--d:-12.577010127173104;width:0.7%;left:93.9%;top:15.8%;rotate:194deg;opacity:0.85"><img src="tas4.webp" alt="" style="--d:-12.774101150882563;width:0.7%;left:70.4%;top:64.6%;rotate:-40deg;opacity:0.85"><img src="tas4.webp" alt="" style="--d:-13.025247698057008;width:0.7%;left:88.8%;top:40.6%;rotate:-119deg;opacity:0.85"><img src="tas1.webp" alt="" style="--d:-13.195139320533396;width:0.7%;left:83.2%;top:44.2%;rotate:-102deg;opacity:0.85"><img src="tas6.webp" alt="" style="--d:-13.868214187299122;width:0.8%;left:55.2%;top:72.7%;rotate:-14deg;opacity:0.85"><img src="tas1.webp" alt="" style="--d:-14.77372194934652;width:1.0%;left:57.2%;top:64.4%;rotate:-11deg"><img src="tas1.webp" alt="" style="--d:-14.798527161942088;width:1.0%;left:94.4%;top:26.9%;rotate:212deg"><img src="tas3.webp" alt="" style="--d:-15.551635059677295;width:1.1%;left:52.8%;top:67.3%;rotate:-6deg"><img src="tas5.webp" alt="" style="--d:-16.155134476578418;width:1.2%;left:87.1%;top:23.0%;rotate:197deg"><img src="tas2.webp" alt="" style="--d:-17.41040710496381;width:1.3%;left:56.4%;top:73.8%;rotate:-16deg"><img src="tas1.webp" alt="" style="--d:-18.13656782346715;width:1.4%;left:75.4%;top:45.6%;rotate:-70deg"><img src="tas2.webp" alt="" style="--d:-20.165951441869808;width:1.7%;left:51.2%;top:74.6%;rotate:-9deg"><img src="tas3.webp" alt="" style="--d:-23.07103378953515;width:2.2%;left:72.3%;top:52.5%;rotate:-48deg"><img src="tas3.webp" alt="" style="--d:-24.40190776714223;width:2.3%;left:55.8%;top:58.8%;rotate:-2deg"><img src="tas7.webp" alt="" style="--d:-26.892187363798666;width:2.7%;left:60.0%;top:64.7%;rotate:-17deg"><img src="tas8.webp" alt="" style="--d:-28.80155554224768;width:3.0%;left:61.7%;top:71.6%;rotate:-24deg"><img src="tas2.webp" alt="" style="--d:-40;width:3.6%;left:64.0%;top:70.0%;rotate:-28deg"><img src="tas7.webp" alt="" style="--d:-30;width:5.2%;left:90.0%;top:9.0%;rotate:181deg"><img src="tas3.webp" alt="" style="--d:-54;width:8.6%;left:56.0%;top:44.0%;rotate:24deg"></span>
+    <img class="gz" src="gezegen.webp" alt="">
+    <span><img src="tas5.webp" alt="" style="--d:-11.150717450257584;width:0.5%;left:53.1%;top:77.0%;rotate:-13deg;opacity:0.85"><img src="tas3.webp" alt="" style="--d:-11.152683858153866;width:0.5%;left:92.7%;top:33.4%;rotate:224deg;opacity:0.85"><img src="tas1.webp" alt="" style="--d:-11.17398625320886;width:0.5%;left:53.4%;top:66.7%;rotate:-6deg;opacity:0.85"><img src="tas7.webp" alt="" style="--d:-11.217604194893493;width:0.5%;left:62.2%;top:73.4%;rotate:-26deg;opacity:0.85"><img src="tas4.webp" alt="" style="--d:-11.23022733603468;width:0.5%;left:95.8%;top:-2.9%;rotate:178deg;opacity:0.85"><img src="tas7.webp" alt="" style="--d:-11.4960542495846;width:0.5%;left:94.5%;top:27.3%;rotate:213deg;opacity:0.85"><img src="tas6.webp" alt="" style="--d:-11.813263354210687;width:0.5%;left:52.0%;top:71.4%;rotate:-8deg;opacity:0.85"><img src="tas3.webp" alt="" style="--d:-12.355901634222406;width:0.6%;left:95.2%;top:38.9%;rotate:-125deg;opacity:0.85"><img src="tas4.webp" alt="" style="--d:-12.624806174810221;width:0.7%;left:86.9%;top:37.6%;rotate:-125deg;opacity:0.85"><img src="tas4.webp" alt="" style="--d:-12.87757338245073;width:0.7%;left:54.1%;top:64.1%;rotate:-5deg;opacity:0.85"><img src="tas2.webp" alt="" style="--d:-13.099644372896137;width:0.7%;left:82.4%;top:48.8%;rotate:-89deg;opacity:0.85"><img src="tas7.webp" alt="" style="--d:-13.300135285467682;width:0.8%;left:83.4%;top:36.4%;rotate:-128deg;opacity:0.85"><img src="tas6.webp" alt="" style="--d:-14.523023039935634;width:0.9%;left:74.4%;top:69.4%;rotate:-49deg"><img src="tas4.webp" alt="" style="--d:-14.78704504917393;width:1.0%;left:49.1%;top:74.4%;rotate:-6deg"><img src="tas1.webp" alt="" style="--d:-14.985444346528324;width:1.0%;left:61.6%;top:68.7%;rotate:-22deg"><img src="tas3.webp" alt="" style="--d:-15.633327326438089;width:1.1%;left:56.4%;top:60.9%;rotate:-6deg"><img src="tas4.webp" alt="" style="--d:-16.94810784115879;width:1.3%;left:89.0%;top:37.5%;rotate:-127deg"><img src="tas2.webp" alt="" style="--d:-18.124779825973974;width:1.4%;left:82.8%;top:42.8%;rotate:-106deg"><img src="tas5.webp" alt="" style="--d:-18.771800289320428;width:1.5%;left:82.1%;top:44.7%;rotate:-99deg"><img src="tas3.webp" alt="" style="--d:-21.33600215737247;width:1.9%;left:62.1%;top:60.0%;rotate:-17deg"><img src="tas4.webp" alt="" style="--d:-24.081083120901877;width:2.3%;left:65.7%;top:55.9%;rotate:-24deg"><img src="tas2.webp" alt="" style="--d:-24.830906024160317;width:2.4%;left:67.6%;top:58.9%;rotate:-32deg"><img src="tas3.webp" alt="" style="--d:-24;width:2.8%;left:82.0%;top:16.0%;rotate:174deg"><img src="tas8.webp" alt="" style="--d:-22;width:3.2%;left:47.0%;top:20.0%;rotate:74deg"><img src="tas5.webp" alt="" style="--d:-33;width:4.2%;left:60.0%;top:57.0%;rotate:-9deg"><img src="tas2.webp" alt="" style="--d:-38;width:5.4%;left:49.5%;top:63.0%;rotate:3deg"></span>
+  </div>
+  <div class="ic">
+    <div class="hx">
+      <h1 data-en="Your computer, your way.">Bilgisayarın, senin tarzında.</h1>
+      <p data-en="BetelgeuseOS is a free desktop operating system with its own desktop, its own apps and its own installer. It is based on Debian 13 and runs even on 2 GB of memory.">BetelgeuseOS kendi masaüstü, kendi uygulamaları ve kendi kurulumu olan ücretsiz bir işletim sistemi. Debian 13 tabanlı, 2 GB bellekle bile çalışıyor.</p>
+      <div class="sr">
+        <a class="dg a" href="https://github.com/ssa9er/BetelgeuseOS/releases/download/v1.1.0/BetelgeuseOS-1.1.0.iso" data-en="Download 1.1.0">1.1.0’ı indir</a>
+        <a class="dg" href="#dene" data-en="Try it on this page">Bu sayfada dene</a>
+      </div>
+      <p class="mu kc" data-en="ISO file, 1.8 GB. <a href='#indir'>Install steps</a> · <a href='#surum'>All versions</a>">ISO dosyası, 1,8 GB. <a href="#indir">Kurulum adımları</a> · <a href="#surum">Tüm sürümler</a></p>
+    </div>
+    <section id="dene">
+      <div class="ds">
+        <div><h3 data-en="Go on, click around">Hadi, tıkla ve gez</h3><p class="mu" data-en="Open the apps, drag the windows, change the layout.">Uygulamaları aç, pencereleri sürükle, düzeni değiştir.</p></div>
+        <div class="sec" id="tarz" role="group" aria-label="Masaüstü düzeni"></div>
+      </div>
+      <div id="sah"><div id="ms"></div></div>
+      <p class="mu kc" data-en="Made from real screenshots of the system. Weather, files and songs are sample content.">Sistemin gerçek ekran görüntülerinden hazırlandı. Hava durumu, dosyalar ve şarkılar örnektir.</p>
+    </section>
+  </div>
+</main>
+
+<style>
+.sy{background:var(--or);color:#1d0a03}
+.sy .ic{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;padding-block:clamp(36px,5vw,64px)}
+.sy b{display:block;font-size:clamp(34px,4.6vw,60px);letter-spacing:-.04em;line-height:1;font-weight:780;white-space:nowrap}
+.sy span{display:block;margin-top:10px;font-weight:550;line-height:1.4}
+@media(max-width:860px){.sy .ic{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="sy"><div class="ic">
+  <div><b data-en="~650 MB">~650 MB</b><span data-en="memory in use when idle, measured on a 4 GB virtual machine">boştayken kullandığı bellek (4 GB’lık sanal makinede ölçüldü)</span></div>
+  <div><b>2 GB</b><span data-en="of memory is enough; Lite mode turns on by itself">bellek yetiyor, Hafif mod kendiliğinden açılıyor</span></div>
+  <div><b data-en="3 layouts">3 düzen</b><span data-en="ready to use, or design your own taskbar">hazır geliyor, istersen görev çubuğunu kendin tasarla</span></div>
+  <div><b data-en="Free">Ücretsiz</b><span data-en="to download, install and use">indirmesi, kurması ve kullanması</span></div>
+</div></section>
+
+<style>
+.bl{padding-block:clamp(64px,9vw,130px)}
+.bs2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 60px;align-items:end;margin-bottom:34px}
+@media(max-width:800px){.bs2{grid-template-columns:minmax(0,1fr)}}
+#ke{position:relative;aspect-ratio:16/9;border-radius:clamp(12px,1.6vw,22px);overflow:hidden;background:url(kilit.webp) center/cover;box-shadow:0 0 0 1px #ffffff2b;container-type:inline-size;user-select:none;-webkit-user-select:none}
+#ke button{position:absolute;padding:0;border:0;background:none;transform:translate(-50%,-50%);cursor:grab;touch-action:none;border-radius:14px}
+#ke button:active{cursor:grabbing}#ke img{width:100%;pointer-events:none}
+@media(max-width:700px){#ke{aspect-ratio:3/4}}
+</style>
+<section class="bl" id="kilit"><div class="ic">
+  <div class="bs2"><h2 data-en="A lock screen you arrange yourself">Kilit ekranını kendin diz</h2>
+  <div><p class="mu" data-en="Calendar, alarm, world clock, notes, weather. Pick the widgets and put them where you want. Try it here: drag them.">Takvim, alarm, dünya saati, not, hava durumu. Bileşenleri seç, istediğin yere koy. Burada da dene, sürükle.</p></div></div>
+  <div id="ke"></div>
+  <div class="sr" style="margin-top:16px"><button class="dg" type="button" id="topla" data-en="Put them back">Eski yerine koy</button></div>
+</div></section>
+
+<style>
+#oyun{background:#1c0b07;position:relative}
+.og{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.og img{filter:drop-shadow(0 30px 60px #000a)}
+.og h2+p{margin:18px 0 28px}
+.ls{display:grid;gap:0;margin:0;padding:0;list-style:none}
+.ls li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:13px 0;border-top:1px solid #ffffff1c;font-weight:600}
+.ls li span{font-weight:500;color:var(--mu);text-align:end}.ls li.ok span{color:#ffb18b}
+@media(max-width:860px){.og{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="bl" id="oyun"><div class="ic og">
+  <img data-img="oyun" alt="Oyun Merkezi" width="1500" height="915" loading="lazy">
+  <div>
+    <h2 data-en="Which games run?">Hangi oyunlar açılıyor?</h2>
+    <p class="mu" data-en="Game Center installs Steam, Heroic, Lutris and an FPS counter together. Most Steam games run through Proton. Games with strict anti-cheat do not run on any Linux system.">Oyun Merkezi; Steam, Heroic, Lutris ve FPS göstergesini birlikte kurar. Steam’deki oyunların çoğu Proton ile çalışır. Sıkı hile koruması olan oyunlar ise hiçbir Linux sisteminde açılmaz.</p>
+    <ul class="ls">
+      <li class="ok">Counter-Strike 2<span data-en="Has a Linux version">Linux sürümü var</span></li>
+      <li class="ok" data-en="Most Steam games<span>Through Proton</span>">Steam’deki çoğu oyun<span>Proton ile</span></li>
+      <li class="ok" data-en="Epic, GOG, Battle.net<span>Heroic and Lutris</span>">Epic, GOG, Battle.net<span>Heroic ve Lutris ile</span></li>
+      <li>Valorant, LoL, Fortnite<span data-en="Do not run">Açılmaz</span></li>
+      <li>PUBG, PUBG Mobile, Free Fire<span data-en="Do not run">Açılmaz</span></li>
+    </ul>
+    <p class="mu kc"><span data-en="Check a game on ">Merak ettiğin oyuna </span><a href="https://www.protondb.com">protondb.com</a><span data-en=" first."> üzerinden bak.</span></p>
+  </div>
+</div></section>
+
+<style>
+.u3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,44px);margin-top:44px}
+.u3 h3{margin:20px 0 8px}.u3 img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:0 0;border-radius:14px;box-shadow:0 0 0 1px #ffffff26}
+@media(max-width:800px){.u3{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="bl"><div class="ic">
+  <h2 data-en="Ready to use from the first minute">İlk dakikadan kullanıma hazır</h2>
+  <div class="u3">
+    <div><img data-img="magaza" alt="" loading="lazy"><h3 data-en="Thousands of apps">Binlerce uygulama</h3><p class="mu" data-en="The Store installs apps from Flathub in one click. Firefox and LibreOffice are already there, and they open your Word and Excel files.">Mağaza, Flathub’daki uygulamaları tek tıkla kurar. Firefox ve LibreOffice hazır gelir, Word ve Excel dosyalarını açar.</p></div>
+    <div><img data-img="hava" alt="" loading="lazy"><h3 data-en="Its own apps">Kendi uygulamaları</h3><p class="mu" data-en="Files, Settings, Weather, Music, Clock, Camera, Text Editor and more. They all share the same look and follow your theme.">Dosyalar, Ayarlar, Hava Durumu, Müzik, Saat, Kamera, Not Defteri ve fazlası. Hepsi aynı tarzda ve temana uyuyor.</p></div>
+    <div><img data-img="ayar" alt="" loading="lazy"><h3 data-en="Android and Windows apps">Android ve Windows uygulamaları</h3><p class="mu" data-en="Android support with Google Play is optional and needs 4 GB of memory. Many Windows programs run too. Banking apps, Netflix and some programs may not.">Google Play’li Android desteği isteğe bağlı, 4 GB bellek ister. Birçok Windows programı da çalışır. Banka uygulamaları, Netflix ve bazı programlar açılmayabilir.</p></div>
+  </div>
+</div></section>
+
+<style>
+#indir{background:var(--or);color:#1d0a03}
+.ig{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(36px,6vw,90px)}
+#indir .dg.a{background:#1d0a03;color:#fff;border-color:#1d0a03}#indir .dg.a:hover{background:#3a1609}
+#indir .dg:not(.a){background:none;border-color:#1d0a0366;color:#1d0a03}
+.ge{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 22px;margin:30px 0 0;font-weight:550}.ge dt{font-weight:750}.ge dd{margin:0}
+.ad{list-style:none;counter-reset:a;margin:0;padding:0;display:grid;gap:22px}
+.ad li{counter-increment:a;display:grid;grid-template-columns:52px minmax(0,1fr)}
+.ad li::before{content:counter(a);font-size:38px;font-weight:780;line-height:1;letter-spacing:-.04em}
+.ad h3{margin-bottom:5px}
+.uy{background:#1d0a03;color:#ffe9de;border-radius:18px;padding:22px 24px;margin-top:30px}.uy p+p{margin-top:12px}
+.sh{font:500 13px/1.5 ui-monospace,Consolas,monospace;overflow-wrap:anywhere;margin:22px 0 10px}
+@media(max-width:860px){.ig{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="bl" id="indir"><div class="ic ig">
+  <div>
+    <h2 data-en="Download BetelgeuseOS 1.1.0">BetelgeuseOS 1.1.0’ı indir</h2>
+    <p style="margin:18px 0 26px" data-en="One file, 1.8 GB. Released on 22 December 2026.">Tek dosya, 1,8 GB. 22 Aralık 2026’da yayınlandı.</p>
+    <div class="sr"><a class="dg a" href="https://github.com/ssa9er/BetelgeuseOS/releases/download/v1.1.0/BetelgeuseOS-1.1.0.iso" data-en="Download the ISO">ISO’yu indir</a><a class="dg" href="https://github.com/ssa9er/BetelgeuseOS/releases/latest" data-en="What’s new">Yenilikler</a></div>
+    <p style="margin-top:14px"><a href="#surum" data-en="Looking for another version?">Başka bir sürüm mü arıyorsun?</a></p>
+    <dl class="ge">
+      <dt data-en="Processor">İşlemci</dt><dd data-en="64-bit, 2 cores or more">64 bit, en az 2 çekirdek</dd>
+      <dt data-en="Memory">Bellek</dt><dd data-en="At least 2 GB, 4 GB is better">En az 2 GB, 4 GB daha rahat</dd>
+      <dt>Disk</dt><dd data-en="At least 30 GB, SSD is better">En az 30 GB, SSD daha hızlı</dd>
+      <dt>USB</dt><dd data-en="8 GB or larger">8 GB ve üzeri</dd>
+    </dl>
+    <p class="sh" id="sha">SHA256 f29bef9de782aa809e47984fb3288f4072e3ab5eef76c477e0356b0929c98f0b</p>
+    <button class="dg" type="button" id="kop" data-en="Copy the code">Kodu kopyala</button>
+  </div>
+  <div>
+    <ol class="ad">
+      <li><div><h3 data-en="Write it to a USB stick">USB’ye yaz</h3><p data-en="Use <a href='https://rufus.ie'>Rufus</a> or <a href='https://etcher.balena.io'>balenaEtcher</a>. If Rufus asks, choose DD mode. Everything on the stick is erased."><a href="https://rufus.ie">Rufus</a> ya da <a href="https://etcher.balena.io">balenaEtcher</a> kullan. Rufus sorarsa DD modunu seç. Bellekteki her şey silinir.</p></div></li>
+      <li><div><h3 data-en="Turn off Secure Boot">Secure Boot’u kapat</h3><p data-en="Press F2 or Del while the computer starts and turn it off in the settings. BetelgeuseOS does not support it yet.">Bilgisayar açılırken F2 ya da Del’e bas, ayarlardan kapat. BetelgeuseOS henüz desteklemiyor.</p></div></li>
+      <li><div><h3 data-en="Start from the USB stick">USB’den başlat</h3><p data-en="Restart, press F12, F11, F8 or Esc and choose the stick.">Yeniden başlat, F12, F11, F8 ya da Esc’e bas ve USB’yi seç.</p></div></li>
+      <li><div><h3 data-en="Try it first, then install">Önce dene, sonra kur</h3><p data-en="Close the installer and look around. Nothing is written to your disk until you install.">Kurulum penceresini kapatıp gez. Sen kurana kadar diskine hiçbir şey yazılmaz.</p></div></li>
+    </ol>
+    <div class="uy">
+      <p data-en="<b>Back up your files before installing.</b> “Erase disk and install” deletes Windows and everything else on that disk. It cannot be undone."><b>Kurmadan önce dosyalarını yedekle.</b> “Diski temizle ve kur” o diskteki Windows’u ve her şeyi siler, geri alınamaz.</p>
+      <p data-en="If your Windows uses BitLocker, save your <a href='https://account.microsoft.com/devices/recoverykey'>recovery key</a> before you turn off Secure Boot.">Windows’unda BitLocker açıksa Secure Boot’u kapatmadan önce <a href="https://account.microsoft.com/devices/recoverykey">kurtarma anahtarını</a> not et.</p>
+    </div>
+    <p style="margin-top:20px"><a href="https://github.com/ssa9er/BetelgeuseOS/blob/main/INSTALL.md" data-en="Full guide, including virtual machines">Sanal makineler dahil ayrıntılı rehber</a></p>
+  </div>
+</div></section>
+
+<style>
+#surum{padding-bottom:0}
+.sv{border-top:1px solid var(--cz);margin-top:36px}
+.sv article{display:grid;grid-template-columns:minmax(130px,.42fr) minmax(0,1.5fr) 206px;gap:14px 40px;align-items:center;padding:30px 0;border-bottom:1px solid var(--cz)}
+.sv strong{font-size:clamp(34px,4vw,48px);letter-spacing:-.04em;line-height:1;font-weight:760}
+.sv .tr{display:inline-block;margin-top:10px;font-size:14px;font-weight:650;color:var(--or)}.sv .es .tr{color:var(--mu)}
+.sv h3{margin-bottom:6px}.sv .kc{margin-top:8px!important}.sv .dg{padding:0 12px}
+.sv .dg[aria-disabled]{opacity:.55;cursor:default;background:none}
+@media(max-width:760px){.sv article{grid-template-columns:minmax(0,1fr);gap:14px}.sv .dg{width:100%}}
+</style>
+<section class="bl" id="surum"><div class="ic">
+  <h2 data-en="Every version, your choice">Bütün sürümler, istediğini indir</h2>
+  <p class="mu" style="margin-top:16px" data-en="Not sure? Take the newest one. As new versions come out, the older ones stay on this list, but they do not get fixes.">Emin değilsen en yenisini al. Yeni sürümler çıktıkça eskileri de bu listede kalacak, ama düzeltme almayacak.</p>
+  <div class="sv" id="sv"></div>
+</div></section>
+
+<style>
+.sg{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:30px 70px}
+details{border-top:1px solid var(--cz)}details:last-child{border-bottom:1px solid var(--cz)}
+summary{cursor:pointer;padding:20px 40px 20px 0;font-weight:650;font-size:18px;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:6px;top:26px;width:10px;height:10px;border:solid var(--or);border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+details[open] summary::after{transform:rotate(225deg);top:32px}
+details p{color:var(--mu);padding-bottom:22px}
+@media(max-width:800px){.sg{grid-template-columns:minmax(0,1fr)}}
+footer{border-top:1px solid var(--cz);padding:36px 0 48px;font-size:15px;color:var(--mu)}
+footer .ic{display:flex;flex-wrap:wrap;gap:12px 28px}footer a{color:var(--ink);padding:8px 0}footer p{flex-basis:100%;max-width:80ch}
+</style>
+<section class="bl" id="soru"><div class="ic sg">
+  <div><h2 data-en="Questions people ask">En çok sorulanlar</h2><p class="mu" style="margin-top:18px" data-en="Something else, or found a bug? <a href='https://github.com/ssa9er/BetelgeuseOS/issues/new/choose'>Write it on GitHub</a> or send a message on Instagram.">Başka bir şey mi var, hata mı buldun? <a href="https://github.com/ssa9er/BetelgeuseOS/issues/new/choose">GitHub’a yaz</a> ya da Instagram’dan mesaj at.</p></div>
+  <div id="sss"></div>
+</div></section>
+
+<footer><div class="ic">
+  <a href="https://github.com/ssa9er/BetelgeuseOS">GitHub</a><a href="https://www.instagram.com/linuxbetelgeuse">Instagram</a><a href="https://github.com/ssa9er/BetelgeuseOS/blob/main/CHANGELOG.md" data-en="Changelog">Değişiklik listesi</a><a href="https://github.com/ssa9er/BetelgeuseOS/blob/main/LICENSE" data-en="License">Lisans</a>
+  <p data-en="BetelgeuseOS is built on Debian and is not affiliated with the Debian project. Other product names belong to their owners.">BetelgeuseOS, Debian üzerine kuruludur ve Debian projesiyle bağlantılı değildir. Diğer ürün adları sahiplerine aittir.</p>
+</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+let D='tr';
+const T={tr:{magaza:'Mağaza',hava:'Hava Durumu',muzik:'Müzik',ayar:'Ayarlar',dosya:'Dosyalar',oyun:'Oyun Merkezi',baslat:'Başlat menüsü',kapat:'Kapat',b:'BetelgeuseOS',w:'Windows 11',m:'macOS',a:'Açık tema',kop:'Kopyalandı',dil:'English',
+ saat:'Saat',giris:'Giriş',takvim:'Takvim',ay:'Ay takvimi',alarm:'Alarm',dunya:'Dünya saati',not:'Not',tasi:'taşı'},
+en:{magaza:'Store',hava:'Weather',muzik:'Music',ayar:'Settings',dosya:'Files',oyun:'Game Center',baslat:'Start menu',kapat:'Close',b:'BetelgeuseOS',w:'Windows 11',m:'macOS',a:'Light theme',kop:'Copied',dil:'Türkçe',
+ saat:'Clock',giris:'Sign-in',takvim:'Calendar',ay:'Month',alarm:'Alarm',dunya:'World clock',not:'Note',tasi:'move'}};
+const Q=[
+['Windows’um silinir mi?','USB’den denerken hayır, hiçbir şeye dokunmaz. “Diski temizle ve kur” dersen evet, Windows ve bütün dosyaların silinir.','Will it delete Windows?','Not while you try it from the USB stick. If you choose “Erase disk and install”, yes: Windows and all your files are deleted.'],
+['Sürücü kurmam gerekir mi?','Çoğunlukla hayır. AMD ve Intel ekran kartı, Wi-Fi ve ses sürücülerinin çoğu içinde gelir. NVIDIA sürücüsünü Ayarlar › Sürücüler’den kurarsın. Önce USB’den açıp Wi-Fi ve sesi dene.','Do I need to install drivers?','Usually not. Most AMD and Intel graphics, Wi-Fi and sound drivers are included. You install the NVIDIA driver from Settings › Drivers. Start from the USB stick first and test Wi-Fi and sound.'],
+['Güncellemeler nasıl geliyor?','Güvenlik güncellemeleri ve uygulamalar Ayarlar ile Mağaza’dan iner. BetelgeuseOS’un kendi yeni sürümleri şimdilik kendiliğinden gelmiyor, yeni ISO ile kuruluyor.','How do updates work?','Security updates and apps come through Settings and the Store. New versions of BetelgeuseOS itself do not arrive automatically yet; you install them with a new ISO.'],
+['PUBG, Valorant ya da LoL oynayabilir miyim?','Hayır. Bu oyunların hile koruması Linux’a izin vermiyor. Android sürümlerinde de durum aynı.','Can I play PUBG, Valorant or LoL?','No. The anti-cheat in these games does not allow Linux. The Android versions do not run either.'],
+['Ücretsiz mi, açık kaynak mı?','Ücretsiz. Debian ve içindeki paketler kendi açık kaynak lisanslarıyla gelir, BetelgeuseOS’un kendi parçaları ise açık kaynak değil.','Is it free? Is it open source?','It is free. Debian and its packages keep their own open source licenses, but BetelgeuseOS’s own parts are not open source.'],
+['Sanal makinede çalışır mı?','Evet: VMware, VirtualBox, QEMU ve Hyper-V. 4 GB bellek ve 30 GB disk ver, Secure Boot’u kapat.','Does it run in a virtual machine?','Yes: VMware, VirtualBox, QEMU and Hyper-V. Give it 4 GB of memory and a 30 GB disk, and turn off Secure Boot.']];
+
+/* sürümler: yeni bir sürüm GitHub'da yayınlanınca listeye kendiliğinden eklenir */
+const GH='https://github.com/ssa9er/BetelgeuseOS/releases/';
+let SV=[
+ {v:'1.1.0',tarih:'2026-12-22',boyut:1947598848,url:GH+'download/v1.1.0/BetelgeuseOS-1.1.0.iso',not:GH+'tag/v1.1.0',
+  tr:['Kilit ekranı, oyun paketi ve Hafif mod','Sürüklenen kilit ekranı bileşenleri, sağ tıkta “Yeni” menüsü, pencere önizlemeleri, Hava Durumu uygulaması ve birçok düzeltme.'],
+  en:['Lock screen, game pack and Lite mode','Movable lock screen widgets, a “New” menu on right-click, window previews, the Weather app and many fixes.']},
+ {v:'1.0.0',beta:1,boyut:2.12*2**30,url:'',not:'',
+  tr:['İlk herkese açık deneme sürümü','Bilinen hataları var: sanal makinede saat kayması, çöp kutusu ve otomatik tema sorunları. Hepsi 1.1.0’da düzeldi.'],
+  en:['The first public test version','It has known bugs: the clock drifts in virtual machines, and Trash and the automatic theme have problems. All are fixed in 1.1.0.']}];
+const kac=s=>s.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+function surum(){
+  const e=D==='en';$('#sv').innerHTML=SV.map((s,i)=>{const [b,a]=s[D]||[s.ad||'BetelgeuseOS '+s.v,''],g=(s.boyut/2**30).toLocaleString(e?'en-GB':'tr-TR',{maximumFractionDigits:1})+' GB',
+    d=s.tarih?new Date(s.tarih+'T12:00').toLocaleDateString(e?'en-GB':'tr-TR',{day:'numeric',month:'long',year:'numeric'})+' · ':'';
+    return `<article class="${i?'es':''}"><div><strong>${kac(s.v)}</strong><br><span class="tr">${i?(s.beta?'Beta':(e?'Older version':'Eski sürüm')):(e?'Newest':'En yeni')}</span></div><div><h3>${kac(b)}</h3>${a?`<p class="mu">${kac(a)}</p>`:''}<p class="mu kc">${d}${g}${s.not?` · <a href="${kac(s.not)}">${e?'Release notes':'Sürüm notları'}</a>`:''}</p></div>${s.url?`<a class="dg${i?'':' a'}" href="${kac(s.url)}">${e?'Download':'İndir'}</a>`:`<span class="dg" aria-disabled="true">${e?'Not available':'Kullanılabilir değil'}</span>`}</article>`}).join('');
+}
+fetch('https://api.github.com/repos/ssa9er/BetelgeuseOS/releases').then(r=>r.ok?r.json():[]).then(L=>{
+  const yeni=L.filter(x=>!x.draft&&/^v?\d+(\.\d+)+$/.test(x.tag_name)).map(x=>({x,v:x.tag_name.replace(/^v/,''),f:x.assets.find(a=>/\.iso$/i.test(a.name))})).filter(o=>o.f&&!SV.some(s=>s.v===o.v))
+   .map(o=>({v:o.v,beta:o.x.prerelease,ad:o.x.name,tarih:(o.x.published_at||'').slice(0,10),boyut:o.f.size,url:o.f.browser_download_url,not:o.x.html_url}));
+  if(yeni.length){SV=[...yeni,...SV].sort((a,b)=>b.v.localeCompare(a.v,'en',{numeric:true}));surum()}
+}).catch(()=>{});
+
+/* masaüstü */
+const ms=$('#ms'),sah=$('#sah');let st='b',dar=false,W=1920,H=1080,k=1,z=10,acik=[];
+const NK={b:[45,1040,306,456],w:[781,1056,1008,1140],m:[825,1034,907,1093]};
+const SK=[['dosya','dosyalar'],['magaza','yazilim'],['hava','hava'],['oyun','betelgeuse-oyun'],['muzik','ses'],['ayar','ayarlar']];
+const en={dosya:980,magaza:1020,hava:900,oyun:1060,muzik:1000,ayar:1060,baslat:760},oran={dosya:.654,magaza:.661,hava:.673,oyun:.61,muzik:.661,ayar:.6,baslat:.756};
+const kay=()=>dar&&st!=='b'&&st!=='a'?(W-1920)/2:0;
+function ciz(){
+  const s=st==='a'?'b':st,x=kay(),i=(n,y,w)=>`<img class="cb" alt="" src="${D}/${n}.webp" style="left:${x}px;top:${y}px">`;
+  ms.className=st==='a'?'acik':'';
+  const bar=st==='b'?i('bet_ust',0)+i('bet_alt',H-70):st==='a'?i('acik_ust',0)+i('acik_alt',H-70):st==='w'?i('windows_alt',H-48):i('mac_ust',0)+`<img class="cb" alt="" src="mac_alt.webp" style="left:${W/2-174.5}px;top:${H-81}px;width:349px">`;
+  const n=NK[s],ny=H-1080+n[1],h=(a,px)=>`<button type="button" data-ac="${a}" aria-label="${T[D][a]}" style="left:${px+x-24}px;top:${ny-24}px;width:48px;height:48px;z-index:900"></button>`;
+  ms.innerHTML=SK.map(([a,ic],j)=>`<button type="button" class="sk" data-ac="${a}" style="left:22px;top:${(st==='w'?26:58)+j*118}px"><img alt="" src="i_${ic}.webp">${T[D][a]}</button>`).join('')+bar+h('baslat',n[0])+h('dosya',n[2])+h('magaza',n[3]);
+  acik.forEach(pen);
+}
+function pen(p,j){
+  const c=p.a==='oyun'||p.a==='baslat',e=document.createElement('div');e.className='pn'+(c?' cp':'')+(p.a==='baslat'?' ba':'')+(j===true?' yeni':'');
+  e.style.cssText=`left:${p.x}px;top:${p.y}px;width:${p.w}px;z-index:${p.z}`;
+  e.innerHTML=`${p.a==='baslat'?'':`<div class="bs">${c?'':T[D][p.a]}</div><button type="button" class="kp" aria-label="${T[D].kapat}: ${T[D][p.a]}"></button>`}<img alt="${T[D][p.a]}" src="${D}/${p.a}.webp" style="aspect-ratio:1/${oran[p.a]}">`;
+  p.e=e;ms.append(e);
+  e.addEventListener('pointerdown',()=>{p.z=e.style.zIndex=++z});
+  const b=e.querySelector('.bs');if(!b)return;
+  e.querySelector('.kp').addEventListener('click',()=>kapa(p));
+  b.addEventListener('pointerdown',v=>{v.preventDefault();b.setPointerCapture(v.pointerId);const X=v.clientX,Y=v.clientY,x=p.x,y=p.y;
+    b.onpointermove=m=>{p.x=Math.max(-p.w+120,Math.min(W-120,x+(m.clientX-X)/k));p.y=Math.max(0,Math.min(H-110,y+(m.clientY-Y)/k));e.style.left=p.x+'px';e.style.top=p.y+'px'};
+    b.onpointerup=b.onpointercancel=()=>{b.onpointermove=null}});
+}
+function kapa(p){p.e.remove();acik=acik.filter(q=>q!==p)}
+function ac(a){
+  const v=acik.find(p=>p.a===a);if(v)return a==='baslat'?kapa(v):void(v.z=v.e.style.zIndex=++z);
+  const w=Math.min(en[a],W-(dar?150:200)),h=w*oran[a]+40,n=acik.length%4;let x=dar?138:210+n*150,y=dar?90+n*70:80+n*55;
+  if(a==='baslat'){x=st==='b'||st==='a'?14:(W-w)/2;y=H-h-(st==='m'?60:44)}
+  const p={a,x:Math.min(x,W-w-12),y:Math.max(50,Math.min(y,H-h-60)),w,z:++z};acik.push(p);pen(p,true);
+}
+ms.addEventListener('click',e=>{const b=e.target.closest('[data-ac]'),m=acik.find(p=>p.a==='baslat');if(b){if(m&&b.dataset.ac!=='baslat')kapa(m);ac(b.dataset.ac)}else if(m&&!e.target.closest('.pn'))kapa(m)});
+function olc(){
+  const g=sah.clientWidth,d=g<640;
+  if(d!==dar||!ms.firstChild){dar=d;W=d?1000:1920;H=d?1120:1080;ms.style.width=W+'px';ms.style.height=H+'px';acik=d?[{a:'hava',x:138,y:150,w:840,z:11}]:[{a:'magaza',x:210,y:92,w:1020,z:11},{a:'hava',x:905,y:246,w:900,z:12}];z=12;ciz()}
+  k=g/W;ms.style.transform=`scale(${k})`;sah.style.height=H*k+'px';
+}
+const ro=new ResizeObserver(olc);
+function tarz(){$('#tarz').innerHTML=['b','w','m','a'].map(x=>`<button type="button" data-t="${x}" aria-pressed="${x===st}">${T[D][x]}</button>`).join('')}
+$('#tarz').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(b){st=b.dataset.t;acik=acik.filter(p=>p.a!=='baslat');tarz();ciz();$(`[data-t=${st}]`).focus()}});
+
+/* uzay: katmanlar fareyle farklı hızda kayar */
+if(matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches){const u=$('.uz');let x=0,y=0,a=0,b=0,f=0;
+  const g=()=>{a+=(x-a)*.07;b+=(y-b)*.07;u.style.setProperty('--fx',a.toFixed(3));u.style.setProperty('--fy',b.toFixed(3));f=Math.abs(x-a)+Math.abs(y-b)>.004?requestAnimationFrame(g):0};
+  addEventListener('pointermove',e=>{if(scrollY>1000)return;x=e.clientX/innerWidth*2-1;y=e.clientY/innerHeight*2-1;f||(f=requestAnimationFrame(g))},{passive:true})}
+
+/* kilit ekranı: ad, x, y, genişlik (geniş) | x, y, genişlik (dar) */
+const KB=[['saat',50,17,26,50,13,52],['giris',50,51,26,50,42,58],['hava',50,83,20,50,61,48],['takvim',14,25,20,27,84,46],['ay',14,63,18.5,0,0,0],['alarm',86,24,14,76,75,31],['dunya',86,50,16,76,90.5,38],['not',86,73,19,0,0,0]];
+let ky={};const ke=$('#ke');
+function kilit(){
+  const d=ke.clientWidth<660,i=d?4:1;
+  ke.innerHTML=KB.filter(b=>b[i+2]).map(b=>{const [x,y]=ky[b[0]+d]||[b[i],b[i+1]];return `<button type="button" data-b="${b[0]}" aria-label="${T[D][b[0]]}: ${T[D].tasi}" style="left:${x}%;top:${y}%;width:${b[i+2]}%"><img alt="" src="${D}/kb_${b[0]}.webp"></button>`}).join('');
+}
+function yer(b,x,y){x=Math.max(4,Math.min(96,x));y=Math.max(4,Math.min(96,y));b.style.left=x+'%';b.style.top=y+'%';ky[b.dataset.b+(ke.clientWidth<660)]=[x,y]}
+ke.addEventListener('pointerdown',e=>{const b=e.target.closest('button');if(!b)return;b.setPointerCapture(e.pointerId);b.style.zIndex=++z;const r=ke.getBoundingClientRect(),X=e.clientX,Y=e.clientY,x=parseFloat(b.style.left),y=parseFloat(b.style.top);
+  b.onpointermove=m=>yer(b,x+(m.clientX-X)/r.width*100,y+(m.clientY-Y)/r.height*100);b.onpointerup=b.onpointercancel=()=>{b.onpointermove=null}});
+ke.addEventListener('keydown',e=>{const b=e.target.closest('button'),d={ArrowLeft:[-2,0],ArrowRight:[2,0],ArrowUp:[0,-2],ArrowDown:[0,2]}[e.key];if(b&&d){e.preventDefault();yer(b,parseFloat(b.style.left)+d[0],parseFloat(b.style.top)+d[1])}});
+$('#topla').addEventListener('click',()=>{ky={};kilit()});
+let kd=null;const rk=new ResizeObserver(()=>{const d=ke.clientWidth<660;if(d!==kd){kd=d;kilit()}});
+
+$('#kop').addEventListener('click',async e=>{const b=e.currentTarget,o=b.textContent;try{await navigator.clipboard.writeText($('#sha').textContent.split(' ')[1]);b.textContent=T[D].kop}catch{getSelection().selectAllChildren($('#sha'))}setTimeout(()=>b.textContent=o,1600)});
+
+/* dil: Türkçe metin sayfada durur, İngilizcesi data-en içinde */
+$$('[data-en]').forEach(e=>e.trk=e.innerHTML);
+function dil(d){
+  D=d;document.documentElement.lang=d;$$('[data-en]').forEach(e=>e.innerHTML=d==='en'?e.dataset.en:e.trk);
+  $$('[data-img]').forEach(e=>{e.src=`${d}/${e.dataset.img}.webp`});$('#dil').textContent=T[d].dil;$('#dil').lang=d==='tr'?'en':'tr';
+  $('#sss').innerHTML=Q.map((q,i)=>`<details${i?'':' open'}><summary>${q[d==='tr'?0:2]}</summary><p>${q[d==='tr'?1:3]}</p></details>`).join('');
+  surum();tarz();if(ms.firstChild)ciz();if(kd!==null)kilit();
+}
+let ilk;try{ilk=localStorage.getItem('dil')}catch{}
+$('#dil').addEventListener('click',()=>{const d=D==='tr'?'en':'tr';try{localStorage.setItem('dil',d)}catch{}dil(d)});
+dil(ilk||(/^tr/i.test(navigator.language)?'tr':'en'));ro.observe(sah);rk.observe(ke);olc();
+}
+</script>
+</body>
+</html>

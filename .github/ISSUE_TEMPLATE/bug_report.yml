@@ -1,0 +1,69 @@
+name: Bug report / Hata bildirimi
+description: Something doesn't work as it should. / Bir şey olması gerektiği gibi çalışmıyor.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping! You can write in English or Turkish.
+        Yardım ettiğin için teşekkürler! İngilizce ya da Türkçe yazabilirsin.
+  - type: dropdown
+    id: version
+    attributes:
+      label: BetelgeuseOS version / Sürüm
+      description: Settings › About / Ayarlar › Hakkında
+      options:
+        - "1.1.0"
+        - "1.0.0"
+        - Other / Diğer
+    validations:
+      required: true
+  - type: dropdown
+    id: machine
+    attributes:
+      label: Where are you running it? / Nerede çalıştırıyorsun?
+      options:
+        - Real computer, installed / Gerçek bilgisayar, kurulu
+        - Real computer, live USB / Gerçek bilgisayar, canlı USB
+        - VMware
+        - VirtualBox
+        - QEMU / KVM
+        - Hyper-V
+        - Other / Diğer
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Hardware / Donanım
+      description: CPU, RAM, graphics card / İşlemci, bellek, ekran kartı
+      placeholder: "Intel Core i5-12450H, 8 GB RAM, Intel UHD"
+  - type: dropdown
+    id: language
+    attributes:
+      label: System language / Sistem dili
+      options:
+        - English
+        - Türkçe
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / Ne oldu?
+      description: What did you expect, and what happened instead? / Ne bekliyordun, ne oldu?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / Hatayı oluşturan adımlar
+      placeholder: |
+        1. Open Settings
+        2. Click ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or video / Ekran görüntüsü ya da video
+      description: Drag files here. / Dosyaları buraya sürükle.

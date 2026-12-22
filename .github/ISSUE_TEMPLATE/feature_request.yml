@@ -1,0 +1,15 @@
+name: Idea / Öneri
+description: Suggest a new feature or an improvement. / Yeni bir özellik ya da iyileştirme öner.
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea / Önerin
+      description: What should BetelgeuseOS do? / BetelgeuseOS ne yapmalı?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help? / Ne işe yarar?

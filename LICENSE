@@ -1,0 +1,36 @@
+BetelgeuseOS License
+
+Copyright (c) 2026 BetelgeuseOS. All rights reserved.
+
+1. What this license covers
+   "BetelgeuseOS components" means the parts made for BetelgeuseOS: the desktop
+   shell, the BetelgeuseOS apps, the installer, settings, scripts, themes,
+   icons, sounds, wallpapers, artwork, the name "BetelgeuseOS" and its logo.
+
+2. What you may do
+   You may download BetelgeuseOS, install it on any number of your own
+   computers and use it for free, for personal, educational or business use.
+   You may share the official, unmodified ISO file or a link to the official
+   download page.
+
+3. What you may not do without written permission
+   - Copy, modify, adapt or reuse BetelgeuseOS components, in whole or in part,
+     in another product or project.
+   - Distribute modified versions of BetelgeuseOS or of its components.
+   - Sell BetelgeuseOS or its components, or present them as your own work.
+   - Use the BetelgeuseOS name or logo for another product.
+
+4. Third-party software
+   BetelgeuseOS includes software from the Debian project and other third
+   parties, such as the Linux kernel, Firefox and LibreOffice. That software is
+   not covered by this license: each part keeps its own license (for example
+   the GNU GPL), and nothing here limits the rights those licenses give you.
+   The license of each Debian package is in /usr/share/doc/<package>/copyright
+   on an installed system. Source code for the Debian packages is available
+   from https://deb.debian.org/debian/ and https://sources.debian.org/.
+   BetelgeuseOS is not affiliated with or endorsed by the Debian project.
+
+5. No warranty
+   BetelgeuseOS is provided "as is", without warranty of any kind. Beta
+   versions may contain bugs. Back up your data before installing. The authors
+   are not liable for any damage or data loss arising from its use.
