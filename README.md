@@ -68,7 +68,7 @@ You also get Files, Text Editor, Clock, Camera, a PDF viewer, an image viewer, a
 - **Weather app** with city search and saved locations.
 - **Lite mode** and a smaller memory footprint for older computers.
 
-The full list, with all fixes, is in the [release notes](../../releases/latest).
+The full list, with all fixes, is in the [changelog](CHANGELOG.md).
 
 ## System requirements
 
@@ -85,7 +85,7 @@ The full list, with all fixes, is in the [release notes](../../releases/latest).
 ## Download and install
 
 1. Download the ISO from the [latest release](../../releases/latest).
-2. Compare its SHA256 with the value in the release notes.
+2. Compare its SHA256 with the value shown next to the file.
 3. Write it to a USB stick (8 GB or larger) with [balenaEtcher](https://etcher.balena.io/), [Rufus](https://rufus.ie/) (choose "DD Image" mode if asked) or [Ventoy](https://www.ventoy.net/).
 4. Start the computer from the USB stick. The live desktop opens and the installer starts by itself.
 
@@ -124,7 +124,7 @@ BetelgeuseOS is built on Debian. The Debian packages it contains, including the 
 - **Hava Durumu uygulaması:** Şehir arama ve kayıtlı konumlar.
 - **Hafif mod:** Eski bilgisayarlar için daha az bellek kullanımı.
 
-Bütün yenilikler ve düzeltmeler [sürüm notlarında](../../releases/latest).
+Bütün yenilikler ve düzeltmeler [değişiklik listesinde](CHANGELOG.md#türkçe).
 
 ### Sistem gereksinimleri
 
@@ -139,7 +139,7 @@ Bütün yenilikler ve düzeltmeler [sürüm notlarında](../../releases/latest).
 
 ### İndirme ve kurulum
 
-1. ISO'yu [son sürüm](../../releases/latest) sayfasından indir ve SHA256 değerini sürüm notundakiyle karşılaştır.
+1. ISO'yu [son sürüm](../../releases/latest) sayfasından indir ve SHA256 değerini dosyanın yanında yazanla karşılaştır.
 2. balenaEtcher, Rufus ya da Ventoy ile en az 8 GB'lık bir USB belleğe yaz.
 3. Bilgisayarı USB'den başlat. Kurulum sihirbazı kendiliğinden açılır.
 
