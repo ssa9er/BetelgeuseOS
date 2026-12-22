@@ -6,7 +6,7 @@
 
 <p align="center">
   A light, good-looking desktop operating system based on Debian 13.<br>
-  <b>Latest version: 1.1.0 (beta)</b> · <a href="../../releases/latest">Download</a> · <a href="../../issues/new/choose">Report a bug</a> · <a href="#türkçe">Türkçe</a>
+  <b>Current version: 1.0.0 (beta)</b> · 1.1.0 is coming soon · <a href="../../releases/latest">Download</a> · <a href="../../issues/new/choose">Report a bug</a> · <a href="#türkçe">Türkçe</a>
 </p>
 
 ---
@@ -18,7 +18,7 @@ BetelgeuseOS is a desktop operating system made to feel familiar from the first 
 - **Its own desktop:** floating top and bottom bars, a start menu, search (Super + Space), quick settings, a mini task manager, notifications and a calendar with weather.
 - **Your layout:** switch the taskbar between the BetelgeuseOS, Windows 11 and macOS styles, or design your own.
 - **Themes:** dark, light or automatic (light at sunrise, dark at sunset for your location), with a choice of accent colours.
-- **Built-in apps:** Files, Settings, Store (Flathub), Game Center (Steam, Heroic, Lutris), Weather, Clock, Music, Camera, PDF viewer, image viewer, video player, text editor and LibreOffice.
+- **Built-in apps:** Files, Settings, Store (Flathub), Game Center (Steam, Heroic, Lutris), Weather (from 1.1.0), Clock, Music, Camera, PDF viewer, image viewer, video player, text editor and LibreOffice.
 - **Android apps:** optional Android support with Google Play (needs 4 GB of RAM or more).
 - **Easy installer:** a few steps, optional disk encryption, and the apps you pick are installed for you.
 - **Turkish and English.**
@@ -35,11 +35,11 @@ BetelgeuseOS is a desktop operating system made to feel familiar from the first 
 | | Minimum | Recommended |
 |---|---|---|
 | Processor | 64-bit (x86-64), 2 cores | 4 cores |
-| Memory | 2 GB (Lite mode turns on by itself) | 4 GB or more |
+| Memory | 2 GB (Lite mode from 1.1.0) | 4 GB or more |
 | Disk | 30 GB | 60 GB or more, SSD |
 | Firmware | UEFI or legacy BIOS | UEFI |
 
-- **Secure Boot must be turned off.** Version 1.1.0 does not support Secure Boot yet.
+- **Secure Boot must be turned off.** BetelgeuseOS does not support Secure Boot yet.
 - Android apps need at least 4 GB of memory.
 - Idle memory use is about 600–700 MB (measured on a 4 GB virtual machine).
 
@@ -54,7 +54,7 @@ The full step-by-step guide, including virtual machines, is in [INSTALL.md](INST
 
 ## Found a bug?
 
-Open an [issue](../../issues/new/choose) and pick **Bug report**. Please tell us the version, whether you use a real computer or a virtual machine, and the steps that cause the problem. Screenshots help a lot.
+Open an [issue](../../issues/new/choose) and pick **Bug report**. Pick the version you use, whether you use a real computer or a virtual machine, and the steps that cause the problem. Screenshots help a lot.
 
 ## License
 
@@ -71,16 +71,16 @@ BetelgeuseOS, Debian 13 tabanlı, hafif ve şık bir masaüstü işletim sistemi
 - **Masaüstü:** Yüzen üst ve alt bar, başlat menüsü, arama (Super + Boşluk), hızlı erişim, mini görev yöneticisi, bildirimler, hava durumlu takvim.
 - **Görev çubuğu tarzı:** BetelgeuseOS, Windows 11 ya da macOS düzeni; istersen kendin tasarla.
 - **Tema:** Koyu, açık ya da otomatik (konumuna göre gün doğumunda açık, gün batımında koyu) ve vurgu rengi seçimi.
-- **Uygulamalar:** Dosyalar, Ayarlar, Mağaza (Flathub), Oyun Merkezi (Steam, Heroic, Lutris), Hava Durumu, Saat, Müzik, Kamera, PDF görüntüleyici, resim görüntüleyici, video oynatıcı, metin düzenleyici ve LibreOffice.
+- **Uygulamalar:** Dosyalar, Ayarlar, Mağaza (Flathub), Oyun Merkezi (Steam, Heroic, Lutris), Hava Durumu (1.1.0), Saat, Müzik, Kamera, PDF görüntüleyici, resim görüntüleyici, video oynatıcı, metin düzenleyici ve LibreOffice.
 - **Android uygulamaları:** İsteğe bağlı, Google Play ile (en az 4 GB bellek gerekir).
 - **Kolay kurulum:** Birkaç adım, isteğe bağlı disk şifreleme; seçtiğin uygulamalar kurulumda iner.
 
 ### Sistem gereksinimleri
 
 - **İşlemci:** 64 bit, en az 2 çekirdek
-- **Bellek:** En az 2 GB (Hafif mod kendiliğinden açılır), önerilen 4 GB
+- **Bellek:** En az 2 GB (1.1.0'dan itibaren Hafif mod), önerilen 4 GB
 - **Disk:** En az 30 GB
-- **Secure Boot kapalı olmalı.** 1.1.0 sürümü henüz desteklemiyor.
+- **Secure Boot kapalı olmalı.** BetelgeuseOS henüz desteklemiyor.
 
 ### İndirme ve kurulum
 

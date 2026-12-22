@@ -10,12 +10,12 @@
 
 ## 1. Download
 
-Download `BetelgeuseOS-1.1.0.iso` from the [latest release](../../releases/latest).
+Download the ISO (for example `BetelgeuseOS-1.0.0.iso`) from the [latest release](../../releases/latest).
 
 To check that the download is not damaged, compare its SHA256 with the value in the release notes:
 
-- **Windows (PowerShell):** `Get-FileHash .\BetelgeuseOS-1.1.0.iso -Algorithm SHA256`
-- **Linux / macOS:** `sha256sum BetelgeuseOS-1.1.0.iso`
+- **Windows (PowerShell):** `Get-FileHash .\BetelgeuseOS-1.0.0.iso -Algorithm SHA256`
+- **Linux / macOS:** `sha256sum BetelgeuseOS-1.0.0.iso`
 
 ## 2. Write it to a USB stick
 
@@ -27,7 +27,7 @@ Use one of these free tools:
 
 ## 3. Turn off Secure Boot
 
-BetelgeuseOS 1.1.0 does not support Secure Boot yet.
+BetelgeuseOS does not support Secure Boot yet.
 
 1. Restart the computer and open the firmware setup. The key is usually **F2**, **Del**, **F10** or **Esc**; it is shown briefly when the computer starts.
 2. Find **Secure Boot** (often under *Security* or *Boot*) and set it to **Disabled**.
@@ -61,7 +61,7 @@ On first start the Welcome app helps you finish setup. You can also set a PIN fo
 BetelgeuseOS works in VMware Workstation, VirtualBox, QEMU and Hyper-V.
 
 - **Type:** Linux › Debian 12 / 13 (64-bit), or "Other Linux 6.x kernel".
-- **Memory:** 4096 MB (2048 MB works with Lite mode). **Processors:** 2–4. **Disk:** 30 GB or more.
+- **Memory:** 4096 MB (2048 MB works with Lite mode from 1.1.0). **Processors:** 2–4. **Disk:** 30 GB or more.
 - **Firmware:** UEFI, with **Secure Boot off**.
 - **VirtualBox:** tick "Skip Unattended Installation" in the new VM wizard.
 - **Hyper-V:** in the VM's Settings › Security, untick "Enable Secure Boot".
@@ -82,7 +82,7 @@ Please [open a bug report](../../issues/new/choose) and tell us what you saw.
 - En az 8 GB'lık bir USB bellek gerekir (içindekiler silinir).
 
 ### 1. İndir
-`BetelgeuseOS-1.1.0.iso` dosyasını [son sürüm](../../releases/latest) sayfasından indir. İstersen sürüm notlarındaki SHA256 değeriyle karşılaştır (Windows'ta PowerShell: `Get-FileHash .\BetelgeuseOS-1.1.0.iso -Algorithm SHA256`).
+ISO dosyasını (örneğin `BetelgeuseOS-1.0.0.iso`) [son sürüm](../../releases/latest) sayfasından indir. İstersen sürüm notlarındaki SHA256 değeriyle karşılaştır (Windows'ta PowerShell: `Get-FileHash .\BetelgeuseOS-1.0.0.iso -Algorithm SHA256`).
 
 ### 2. USB'ye yaz
 balenaEtcher, Rufus ya da Ventoy kullan. Rufus sorarsa **"DD Image modunda yaz"** seçeneğini seç.
@@ -97,4 +97,4 @@ USB takılıyken bilgisayarı yeniden başlat, açılış menüsünü aç (genel
 Dil, klavye, internet, disk, hesap bilgileri (buradaki şifre kilit ekranında kullanılır), uygulamalar ve özet. Kurulum diske göre 10–30 dakika sürer. Bitince USB'yi çıkarıp yeniden başlat; Hoş geldin uygulaması kurulumu tamamlamana yardım eder, istersen orada PIN de ayarlayabilirsin.
 
 ### Sanal makine
-Debian 64 bit seç, 4096 MB bellek (Hafif modla 2048 MB da olur), 2–4 işlemci, en az 30 GB disk, UEFI açık ve **Secure Boot kapalı**. VirtualBox'ta "Katılımsız kurulumu atla"yı işaretle. Kurulumdan sonra yeniden başlatmadan ISO'yu sanal CD sürücüsünden çıkar.
+Debian 64 bit seç, 4096 MB bellek (1.1.0'dan itibaren Hafif modla 2048 MB da olur), 2–4 işlemci, en az 30 GB disk, UEFI açık ve **Secure Boot kapalı**. VirtualBox'ta "Katılımsız kurulumu atla"yı işaretle. Kurulumdan sonra yeniden başlatmadan ISO'yu sanal CD sürücüsünden çıkar.

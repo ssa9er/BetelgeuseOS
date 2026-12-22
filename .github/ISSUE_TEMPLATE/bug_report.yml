@@ -7,12 +7,15 @@ body:
       value: |
         Thanks for helping! You can write in English or Turkish.
         Yardım ettiğin için teşekkürler! İngilizce ya da Türkçe yazabilirsin.
-  - type: input
+  - type: dropdown
     id: version
     attributes:
       label: BetelgeuseOS version / Sürüm
       description: Settings › About / Ayarlar › Hakkında
-      placeholder: "1.1.0"
+      options:
+        - "1.1.0"
+        - "1.0.0"
+        - Other / Diğer
     validations:
       required: true
   - type: dropdown
