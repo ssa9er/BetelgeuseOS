@@ -6,7 +6,7 @@
 
 <p align="center">
   A light, good-looking desktop operating system based on Debian 13.<br>
-  <b>Current version: 1.0.0 (beta)</b> · 1.1.0 is coming soon · <a href="../../releases/latest">Download</a> · <a href="../../issues/new/choose">Report a bug</a> · <a href="#türkçe">Türkçe</a>
+  <b>Current version: 1.0.0 (beta)</b> · 1.1.0 is coming soon · <a href="../../releases">Download</a> · <a href="../../issues/new/choose">Report a bug</a> · <a href="#türkçe">Türkçe</a>
 </p>
 
 ---
@@ -45,7 +45,7 @@ BetelgeuseOS is a desktop operating system made to feel familiar from the first 
 
 ## Download and install
 
-1. Download the ISO from the [latest release](../../releases/latest).
+1. Download the ISO from the [Releases page](../../releases).
 2. Check the download: compare the file's SHA256 with the value in the release notes.
 3. Write it to a USB stick (8 GB or larger) with [balenaEtcher](https://etcher.balena.io/), [Rufus](https://rufus.ie/) (choose "DD Image" mode if asked) or [Ventoy](https://www.ventoy.net/).
 4. Start the computer from the USB stick. The live desktop opens and the installer starts by itself.
@@ -84,7 +84,7 @@ BetelgeuseOS, Debian 13 tabanlı, hafif ve şık bir masaüstü işletim sistemi
 
 ### İndirme ve kurulum
 
-ISO'yu [son sürüm](../../releases/latest) sayfasından indir, balenaEtcher, Rufus ya da Ventoy ile bir USB belleğe yaz ve bilgisayarı USB'den başlat. Ayrıntılı rehber: [INSTALL.md](INSTALL.md).
+ISO'yu [sürümler](../../releases) sayfasından indir, balenaEtcher, Rufus ya da Ventoy ile bir USB belleğe yaz ve bilgisayarı USB'den başlat. Ayrıntılı rehber: [INSTALL.md](INSTALL.md).
 
 ### Hata bildirimi
 

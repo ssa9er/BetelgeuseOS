@@ -10,7 +10,7 @@
 
 ## 1. Download
 
-Download the ISO (for example `BetelgeuseOS-1.0.0.iso`) from the [latest release](../../releases/latest).
+Download the ISO (for example `BetelgeuseOS-1.0.0.iso`) from the [Releases page](../../releases).
 
 To check that the download is not damaged, compare its SHA256 with the value in the release notes:
 
@@ -82,7 +82,7 @@ Please [open a bug report](../../issues/new/choose) and tell us what you saw.
 - En az 8 GB'lık bir USB bellek gerekir (içindekiler silinir).
 
 ### 1. İndir
-ISO dosyasını (örneğin `BetelgeuseOS-1.0.0.iso`) [son sürüm](../../releases/latest) sayfasından indir. İstersen sürüm notlarındaki SHA256 değeriyle karşılaştır (Windows'ta PowerShell: `Get-FileHash .\BetelgeuseOS-1.0.0.iso -Algorithm SHA256`).
+ISO dosyasını (örneğin `BetelgeuseOS-1.0.0.iso`) [sürümler](../../releases) sayfasından indir. İstersen sürüm notlarındaki SHA256 değeriyle karşılaştır (Windows'ta PowerShell: `Get-FileHash .\BetelgeuseOS-1.0.0.iso -Algorithm SHA256`).
 
 ### 2. USB'ye yaz
 balenaEtcher, Rufus ya da Ventoy kullan. Rufus sorarsa **"DD Image modunda yaz"** seçeneğini seç.
