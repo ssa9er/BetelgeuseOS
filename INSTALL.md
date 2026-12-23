@@ -4,6 +4,9 @@
 
 ## Before you start
 
+> [!WARNING]
+> **Known issue in 1.1.0: do not use "Erase disk and install".** It erases the disk but stops before the installation is finished. Choose "I'll partition it myself" and then **Open advanced installer** instead, which works. Back up your files first. The fix comes with 1.1.1.
+
 - **Back up your files.** "Erase disk and install" deletes everything on the chosen disk.
 - You need a USB stick of 8 GB or more (its contents will be erased) and an internet connection if you want the installer to download extra apps.
 - Check the [system requirements](README.md#system-requirements).
@@ -47,7 +50,7 @@ The boot animation appears, then the live desktop. The installer opens by itself
 2. **Keyboard:** choose your layout and try it in the box below.
 3. **Internet:** connect to Wi-Fi if you want apps downloaded during installation. You can skip this.
 4. **Disk:**
-   - **Erase disk and install:** uses the whole disk. You can also turn on disk encryption here.
+   - **Erase disk and install:** do not use it in 1.1.0, see the [known issue](#before-you-start). Uses the whole disk. You can also turn on disk encryption here.
    - **Install alongside Windows** and **Partition manually** open the advanced installer.
 5. **Your account:** your name, user name, password and computer name. This password is the one you will use on the lock screen.
 6. **Apps:** pick extra apps such as Steam, Discord, Spotify or VLC. If there is no internet, they are installed on the first start.
@@ -78,6 +81,10 @@ Please [open a bug report](../../issues/new/choose) and tell us what you saw.
 ## Türkçe
 
 ### Başlamadan önce
+
+> [!WARNING]
+> **1.1.0'da bilinen sorun: "Diski temizle ve kur" seçeneğini kullanma.** Diski siliyor ama kurulumu bitirmeden duruyor. Onun yerine "Kendim bölümlendireyim" seçip **Gelişmiş kurulumu aç** de, bu yol çalışıyor. Önce dosyalarını yedekle. Düzeltme 1.1.1 ile gelecek.
+
 - **Dosyalarını yedekle.** "Diski temizle ve kur" seçilen diskteki her şeyi siler.
 - En az 8 GB'lık bir USB bellek gerekir (içindekiler silinir).
 
