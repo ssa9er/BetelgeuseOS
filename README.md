@@ -87,7 +87,7 @@ The full list, with all fixes, is in the [changelog](CHANGELOG.md).
 ## Download and install
 
 > [!WARNING]
-> **Known issue in 1.1.0:** on some computers the installer can stop with an error. It erases the chosen disk first, so back up your files before you install, and try BetelgeuseOS in a virtual machine or from the USB stick first. A fix is planned for 1.1.1. If it happens to you, please open an [issue](../../issues) and attach `/var/log/betelgeuse-kurulum.log`.
+> **Known issue in 1.1.0: do not use "Erase disk and install".** It erases the disk but stops before the installation is finished. Choose the manual partitioning option and then **Open advanced installer** instead, which works. Back up your files first. The fix comes with 1.1.1, planned for January 11–31, 2027.
 
 1. Download the ISO from the [latest release](../../releases/latest).
 2. Compare its SHA256 with the value shown next to the file.
@@ -146,7 +146,7 @@ Bütün yenilikler ve düzeltmeler [değişiklik listesinde](CHANGELOG.md#türk�
 ### İndirme ve kurulum
 
 > [!WARNING]
-> **1.1.0'da bilinen sorun:** Kurulum sihirbazı bazı bilgisayarlarda hata verip yarıda kalabilir. Sihirbaz işe seçtiğin diski silerek başlar, bu yüzden kurmadan önce dosyalarını yedekle ve BetelgeuseOS'u önce sanal makinede ya da USB'den dene. Düzeltme 1.1.1 için planlandı. Başına gelirse bir [hata kaydı](../../issues) aç ve `/var/log/betelgeuse-kurulum.log` dosyasını ekle.
+> **1.1.0'da bilinen sorun: "Diski temizle ve kur" seçeneğini kullanma.** Diski siliyor ama kurulumu bitirmeden duruyor. Onun yerine "Kendim bölümlendireyim" seçip **Gelişmiş kurulumu aç** de, bu yol çalışıyor. Önce dosyalarını yedekle. Düzeltme 11-31 Ocak 2027 arasında çıkması planlanan 1.1.1 ile gelecek.
 
 1. ISO'yu [son sürüm](../../releases/latest) sayfasından indir ve SHA256 değerini dosyanın yanında yazanla karşılaştır.
 2. balenaEtcher, Rufus ya da Ventoy ile en az 8 GB'lık bir USB belleğe yaz.
