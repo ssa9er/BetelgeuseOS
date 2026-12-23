@@ -87,7 +87,7 @@ The full list, with all fixes, is in the [changelog](CHANGELOG.md).
 ## Download and install
 
 > [!WARNING]
-> **Known issue in 1.1.0: do not use "Erase disk and install".** It erases the disk but stops before the installation is finished. Choose the manual partitioning option and then **Open advanced installer** instead, which works. Back up your files first. The fix comes with 1.1.1, planned for January 11–31, 2027.
+> **Known issue in 1.1.0: do not use "Erase disk and install".** It erases the disk but stops before the installation is finished. Choose "I'll partition it myself" and then **Open advanced installer** instead, which works. Back up your files first. The fix comes with 1.1.1, planned for January 11–31, 2027.
 
 1. Download the ISO from the [latest release](../../releases/latest).
 2. Compare its SHA256 with the value shown next to the file.
