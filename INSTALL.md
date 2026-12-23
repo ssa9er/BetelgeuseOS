@@ -2,6 +2,9 @@
 
 [Türkçe rehber aşağıda](#türkçe)
 
+> [!CAUTION]
+> **Do not install 1.1.0 on a disk that has files you need.** Its installer has serious bugs and can erase the whole disk, even if you do not choose "Erase disk and install". Trying it from a USB stick or in a virtual machine is fine: nothing is written to your disk unless you start the installation. Please wait for the 1.1.1 beta, planned for January 11–31, 2027.
+
 ## Before you start
 
 - **Back up your files.** "Erase disk and install" deletes everything on the chosen disk.
@@ -41,7 +44,7 @@ Restart with the stick plugged in and open the boot menu. The key is usually **F
 
 The boot animation appears, then the live desktop. The installer opens by itself after a few seconds. If you close it, you can open it again from the **Install BetelgeuseOS** icon on the desktop.
 
-## 5. Run the installer
+## 5. Run the installer (1.1.0: only on an empty disk or in a virtual machine)
 
 1. **Language:** Türkçe or English. The installed system uses the language you pick here.
 2. **Keyboard:** choose your layout and try it in the box below.
@@ -77,6 +80,9 @@ Please [open a bug report](../../issues/new/choose) and tell us what you saw.
 
 ## Türkçe
 
+> [!CAUTION]
+> **1.1.0'ı içinde sana lazım dosyalar olan bir diske kurma.** Kurulumunda ciddi hatalar var, "Diski temizle ve kur"u seçmesen bile bütün diski silebilir. USB'den ya da sanal makinede denemek sorun değil: kurulumu başlatmadığın sürece diskine hiçbir şey yazılmaz. Kurmak için 11-31 Ocak 2027 arasında planlanan 1.1.1 betayı bekle.
+
 ### Başlamadan önce
 - **Dosyalarını yedekle.** "Diski temizle ve kur" seçilen diskteki her şeyi siler.
 - En az 8 GB'lık bir USB bellek gerekir (içindekiler silinir).
@@ -93,7 +99,7 @@ Bilgisayar açılırken **F2**, **Del**, **F10** ya da **Esc** ile ayarlara gir.
 ### 4. USB'den başlat
 USB takılıyken bilgisayarı yeniden başlat, açılış menüsünü aç (genelde **F12**, **F11**, **F8** ya da **Esc**) ve USB belleği seç. Canlı masaüstü açılır, kurulum sihirbazı birkaç saniye sonra kendiliğinden gelir. Kapatırsan masaüstündeki **BetelgeuseOS'u kur** simgesinden yeniden açabilirsin.
 
-### 5. Kurulum
+### 5. Kurulum (1.1.0: yalnızca boş diskte ya da sanal makinede)
 Dil, klavye, internet, disk, hesap bilgileri (buradaki şifre kilit ekranında kullanılır), uygulamalar ve özet. Kurulum diske göre 10–30 dakika sürer. Bitince USB'yi çıkarıp yeniden başlat; Hoş geldin uygulaması kurulumu tamamlamana yardım eder, istersen orada PIN de ayarlayabilirsin.
 
 ### Sanal makine

@@ -16,6 +16,9 @@
   <a href="#türkçe"><img src="https://img.shields.io/badge/Dil-Türkçe-3a3d4a?style=for-the-badge&labelColor=14151b" alt="Türkçe"></a>
 </p>
 
+> [!CAUTION]
+> **Do not install 1.1.0 on a disk that has files you need.** Its installer has serious bugs and can erase the whole disk, even if you do not choose "Erase disk and install". Trying it from a USB stick or in a virtual machine is fine: nothing is written to your disk unless you start the installation. Please wait for the 1.1.1 beta, planned for January 11–31, 2027.
+
 BetelgeuseOS is built on four ideas:
 
 | Light | Open to everything | Fast | Yours |
@@ -84,15 +87,15 @@ The full list, with all fixes, is in the [changelog](CHANGELOG.md).
 > [!IMPORTANT]
 > **Turn off Secure Boot before you install.** BetelgeuseOS does not support it yet. Android apps need at least 4 GB of memory.
 
-## Download and install
+## Download and try it
 
-> [!WARNING]
-> **Known issue in 1.1.0: do not use "Erase disk and install".** It erases the disk but stops before the installation is finished. Choose "I'll partition it myself" and then **Open advanced installer** instead, which works. Back up your files first. The fix comes with 1.1.1, planned for January 11–31, 2027.
+> [!CAUTION]
+> **Do not install 1.1.0 on a disk that has files you need.** Its installer has serious bugs and can erase the whole disk, even if you do not choose "Erase disk and install". Trying it from a USB stick or in a virtual machine is fine: nothing is written to your disk unless you start the installation. Please wait for the 1.1.1 beta, planned for January 11–31, 2027.
 
 1. Download the ISO from the [latest release](../../releases/latest).
 2. Compare its SHA256 with the value shown next to the file.
 3. Write it to a USB stick (8 GB or larger) with [balenaEtcher](https://etcher.balena.io/), [Rufus](https://rufus.ie/) (choose "DD Image" mode if asked) or [Ventoy](https://www.ventoy.net/).
-4. Start the computer from the USB stick. The live desktop opens and the installer starts by itself.
+4. Start the computer from the USB stick. The live desktop opens and the installer starts by itself. **Close the installer** and look around.
 
 > [!WARNING]
 > "Erase disk and install" deletes everything on the chosen disk. Back up your files first.
@@ -114,6 +117,9 @@ BetelgeuseOS is built on Debian. The Debian packages it contains, including the 
 ## Türkçe
 
 **BetelgeuseOS 1.1.0**, Debian 13 tabanlı, hafif bir masaüstü işletim sistemi. Kendi masaüstü, kendi uygulamaları ve kendi kurulum sihirbazı var.
+
+> [!CAUTION]
+> **1.1.0'ı içinde sana lazım dosyalar olan bir diske kurma.** Kurulumunda ciddi hatalar var, "Diski temizle ve kur"u seçmesen bile bütün diski silebilir. USB'den ya da sanal makinede denemek sorun değil: kurulumu başlatmadığın sürece diskine hiçbir şey yazılmaz. Kurmak için 11-31 Ocak 2027 arasında planlanan 1.1.1 betayı bekle.
 
 | Hafif | Her şeye erişim | Performans | Tercih özgürlüğü |
 |---|---|---|---|
@@ -143,14 +149,14 @@ Bütün yenilikler ve düzeltmeler [değişiklik listesinde](CHANGELOG.md#türk�
 > [!IMPORTANT]
 > **Kurmadan önce Secure Boot'u kapat.** BetelgeuseOS henüz desteklemiyor. Android uygulamaları için en az 4 GB bellek gerekir.
 
-### İndirme ve kurulum
+### İndir ve dene
 
-> [!WARNING]
-> **1.1.0'da bilinen sorun: "Diski temizle ve kur" seçeneğini kullanma.** Diski siliyor ama kurulumu bitirmeden duruyor. Onun yerine "Kendim bölümlendireyim" seçip **Gelişmiş kurulumu aç** de, bu yol çalışıyor. Önce dosyalarını yedekle. Düzeltme 11-31 Ocak 2027 arasında çıkması planlanan 1.1.1 ile gelecek.
+> [!CAUTION]
+> **1.1.0'ı içinde sana lazım dosyalar olan bir diske kurma.** Kurulumunda ciddi hatalar var, "Diski temizle ve kur"u seçmesen bile bütün diski silebilir. USB'den ya da sanal makinede denemek sorun değil: kurulumu başlatmadığın sürece diskine hiçbir şey yazılmaz. Kurmak için 11-31 Ocak 2027 arasında planlanan 1.1.1 betayı bekle.
 
 1. ISO'yu [son sürüm](../../releases/latest) sayfasından indir ve SHA256 değerini dosyanın yanında yazanla karşılaştır.
 2. balenaEtcher, Rufus ya da Ventoy ile en az 8 GB'lık bir USB belleğe yaz.
-3. Bilgisayarı USB'den başlat. Kurulum sihirbazı kendiliğinden açılır.
+3. Bilgisayarı USB'den başlat. Kurulum sihirbazı kendiliğinden açılır, **onu kapat** ve sistemi gez.
 
 > [!WARNING]
 > "Diski temizle ve kur" seçilen diskteki her şeyi siler. Önce dosyalarını yedekle.
