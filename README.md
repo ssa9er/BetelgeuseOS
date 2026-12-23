@@ -86,6 +86,9 @@ The full list, with all fixes, is in the [changelog](CHANGELOG.md).
 
 ## Download and install
 
+> [!WARNING]
+> **Known issue in 1.1.0:** on some computers the installer can stop with an error. It erases the chosen disk first, so back up your files before you install, and try BetelgeuseOS in a virtual machine or from the USB stick first. A fix is planned for 1.1.1. If it happens to you, please open an [issue](../../issues) and attach `/var/log/betelgeuse-kurulum.log`.
+
 1. Download the ISO from the [latest release](../../releases/latest).
 2. Compare its SHA256 with the value shown next to the file.
 3. Write it to a USB stick (8 GB or larger) with [balenaEtcher](https://etcher.balena.io/), [Rufus](https://rufus.ie/) (choose "DD Image" mode if asked) or [Ventoy](https://www.ventoy.net/).
@@ -141,6 +144,9 @@ Bütün yenilikler ve düzeltmeler [değişiklik listesinde](CHANGELOG.md#türk�
 > **Kurmadan önce Secure Boot'u kapat.** BetelgeuseOS henüz desteklemiyor. Android uygulamaları için en az 4 GB bellek gerekir.
 
 ### İndirme ve kurulum
+
+> [!WARNING]
+> **1.1.0'da bilinen sorun:** Kurulum sihirbazı bazı bilgisayarlarda hata verip yarıda kalabilir. Sihirbaz işe seçtiğin diski silerek başlar, bu yüzden kurmadan önce dosyalarını yedekle ve BetelgeuseOS'u önce sanal makinede ya da USB'den dene. Düzeltme 1.1.1 için planlandı. Başına gelirse bir [hata kaydı](../../issues) aç ve `/var/log/betelgeuse-kurulum.log` dosyasını ekle.
 
 1. ISO'yu [son sürüm](../../releases/latest) sayfasından indir ve SHA256 değerini dosyanın yanında yazanla karşılaştır.
 2. balenaEtcher, Rufus ya da Ventoy ile en az 8 GB'lık bir USB belleğe yaz.
