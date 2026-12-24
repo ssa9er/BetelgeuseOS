@@ -26,11 +26,15 @@ Use one of these free tools:
 
 - **balenaEtcher** (Windows, macOS, Linux): choose the ISO, choose the USB stick, press Flash.
 - **Rufus** (Windows): choose the ISO and press Start. If Rufus asks, pick **"Write in DD Image mode"**.
-- **Ventoy**: install Ventoy on the stick once, then copy the ISO onto it.
+
+Do not use Ventoy for now: some users reported that BetelgeuseOS does not start from it.
 
 ## 3. Turn off Secure Boot
 
 BetelgeuseOS does not support Secure Boot yet.
+
+> [!WARNING]
+> **Using Windows? Save your [BitLocker recovery key](https://account.microsoft.com/devices/recoverykey) before you change Secure Boot.** Windows may ask for it on the next start. If it does and you do not have the key, turn Secure Boot back on.
 
 1. Restart the computer and open the firmware setup. The key is usually **F2**, **Del**, **F10** or **Esc**; it is shown briefly when the computer starts.
 2. Find **Secure Boot** (often under *Security* or *Boot*) and set it to **Disabled**.
@@ -91,9 +95,12 @@ Please [open a bug report](../../issues/new/choose) and tell us what you saw.
 ISO dosyasını (örneğin `BetelgeuseOS-1.1.0.iso`) [sürümler](../../releases) sayfasından indir. İstersen sürüm sayfasında dosyanın yanında yazan SHA256 değeriyle karşılaştır (Windows'ta PowerShell: `Get-FileHash .\BetelgeuseOS-1.1.0.iso -Algorithm SHA256`).
 
 ### 2. USB'ye yaz
-balenaEtcher, Rufus ya da Ventoy kullan. Rufus sorarsa **"DD Image modunda yaz"** seçeneğini seç.
+balenaEtcher ya da Rufus kullan. Rufus sorarsa **"DD Image modunda yaz"** seçeneğini seç. Şimdilik Ventoy kullanma: BetelgeuseOS'un Ventoy ile açılmadığını bildirenler oldu.
 
 ### 3. Secure Boot'u kapat
+> [!WARNING]
+> **Windows kullanıyorsan Secure Boot'a dokunmadan önce [BitLocker kurtarma anahtarını](https://account.microsoft.com/devices/recoverykey) kaydet.** Windows bir sonraki açılışta isteyebilir. İsterse ve anahtarın yoksa Secure Boot'u geri aç.
+
 Bilgisayar açılırken **F2**, **Del**, **F10** ya da **Esc** ile ayarlara gir. **Secure Boot**'u **Disabled** yap, kaydedip çık (genelde **F10**). Eski BIOS'lu bilgisayarlarda bu adım yoktur.
 
 ### 4. USB'den başlat

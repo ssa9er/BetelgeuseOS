@@ -86,6 +86,8 @@ The full list, with all fixes, is in the [changelog](CHANGELOG.md).
 
 > [!IMPORTANT]
 > **Turn off Secure Boot before you install.** BetelgeuseOS does not support it yet. Android apps need at least 4 GB of memory.
+>
+> **Using Windows? Save your [BitLocker recovery key](https://account.microsoft.com/devices/recoverykey) before you change Secure Boot.** Windows may ask for it on the next start. If it does and you do not have the key, turn Secure Boot back on.
 
 ## Download and try it
 
@@ -94,7 +96,7 @@ The full list, with all fixes, is in the [changelog](CHANGELOG.md).
 
 1. Download the ISO from the [latest release](../../releases/latest).
 2. Compare its SHA256 with the value shown next to the file.
-3. Write it to a USB stick (8 GB or larger) with [balenaEtcher](https://etcher.balena.io/), [Rufus](https://rufus.ie/) (choose "DD Image" mode if asked) or [Ventoy](https://www.ventoy.net/).
+3. Write it to a USB stick (8 GB or larger) with [balenaEtcher](https://etcher.balena.io/) or [Rufus](https://rufus.ie/) (choose "DD Image" mode if asked). Do not use Ventoy for now: some users reported that BetelgeuseOS does not start from it.
 4. Start the computer from the USB stick. The live desktop opens and the installer starts by itself. **Close the installer** and look around.
 
 > [!WARNING]
@@ -152,6 +154,8 @@ Bütün yenilikler ve düzeltmeler [değişiklik listesinde](CHANGELOG.md#türk�
 
 > [!IMPORTANT]
 > **Kurmadan önce Secure Boot'u kapat.** BetelgeuseOS henüz desteklemiyor. Android uygulamaları için en az 4 GB bellek gerekir.
+>
+> **Windows kullanıyorsan Secure Boot'a dokunmadan önce [BitLocker kurtarma anahtarını](https://account.microsoft.com/devices/recoverykey) kaydet.** Windows bir sonraki açılışta isteyebilir. İsterse ve anahtarın yoksa Secure Boot'u geri aç.
 
 ### İndir ve dene
 
@@ -159,7 +163,7 @@ Bütün yenilikler ve düzeltmeler [değişiklik listesinde](CHANGELOG.md#türk�
 > **1.1.0'ı içinde sana lazım dosyalar olan bir diske kurma.** Kurulumunda ciddi hatalar var, "Diski temizle ve kur"u seçmesen bile bütün diski silebilir. USB'den ya da sanal makinede denemek sorun değil: kurulumu başlatmadığın sürece diskine hiçbir şey yazılmaz. Kurmak için 11-31 Ocak 2027 arasında planlanan 1.1.1 betayı bekle.
 
 1. ISO'yu [son sürüm](../../releases/latest) sayfasından indir ve SHA256 değerini dosyanın yanında yazanla karşılaştır.
-2. balenaEtcher, Rufus ya da Ventoy ile en az 8 GB'lık bir USB belleğe yaz.
+2. balenaEtcher ya da Rufus ile en az 8 GB'lık bir USB belleğe yaz. Şimdilik Ventoy kullanma: BetelgeuseOS'un Ventoy ile açılmadığını bildirenler oldu.
 3. Bilgisayarı USB'den başlat. Kurulum sihirbazı kendiliğinden açılır, **onu kapat** ve sistemi gez.
 
 > [!WARNING]
