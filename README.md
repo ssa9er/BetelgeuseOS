@@ -102,6 +102,10 @@ The full list, with all fixes, is in the [changelog](CHANGELOG.md).
 
 The [installation guide](INSTALL.md) explains every step and covers virtual machines.
 
+## How it's made
+
+BetelgeuseOS is a one-person project. Most of the code was written with the help of AI. The ideas, design decisions and testing are done by a person. The code has not been independently audited, so please don't keep sensitive data on it yet. The base system is Debian 13, with Debian's own security updates.
+
 ## Found a bug?
 
 Open an [issue](../../issues/new/choose) and pick **Bug report**. Tell us your version, whether you use a real computer or a virtual machine, and the steps that cause the problem. Screenshots help a lot.
@@ -162,6 +166,10 @@ Bütün yenilikler ve düzeltmeler [değişiklik listesinde](CHANGELOG.md#türk�
 > "Diski temizle ve kur" seçilen diskteki her şeyi siler. Önce dosyalarını yedekle.
 
 Ayrıntılı anlatım: [kurulum rehberi](INSTALL.md#türkçe).
+
+### Nasıl yapılıyor?
+
+BetelgeuseOS tek kişilik bir proje. Kodun çoğu yapay zekâ yardımıyla yazıldı. Fikirler, tasarım kararları ve testler bir insana ait. Kod bağımsız bir denetimden geçmedi, bu yüzden şimdilik hassas verilerini burada tutma. Temelinde Debian 13 var, güvenlik güncellemeleri Debian'dan gelir.
 
 ### Hata bildirimi
 
